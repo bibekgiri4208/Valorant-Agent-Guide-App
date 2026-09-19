@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "539647075200",
+    "project_id": "valoguide-be41d",
+    "storage_bucket": "valoguide-be41d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:539647075200:android:e480e696fdd07f5acbd765",
+        "android_client_info": {
+          "package_name": "com.example.valorant_guide_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWc1IXjnAIbi6xQs5FPTGygPcE4MKX9DI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
