@@ -1,4 +1,5 @@
-import 'package:flutter/material.dart';
+import 'package:firebase_core/firebase_core.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import 'package:valorant_guide_app/screens/home/splash_screen.dart';
 import 'package:valorant_guide_app/theme/app_colors.dart';
@@ -6,6 +7,8 @@ import 'package:valorant_guide_app/theme/settings_provider.dart';
 import 'package:valorant_guide_app/theme/theme_provider.dart';
 
 void main() {
+  WidgetsFlutterBinding.ensureInitialized();
+  Firebase.initializeApp();
   runApp(
     MultiProvider(
       providers: [

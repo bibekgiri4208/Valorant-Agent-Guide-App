@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_staggered_animations/flutter_staggered_animations.dart';
 import 'package:valorant_guide_app/data/initiators_data.dart';
 import 'package:valorant_guide_app/screens/agents/agents_detail_screen.dart';

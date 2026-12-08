@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:valorant_guide_app/screens/home/dashboard_screen.dart';
 import 'package:valorant_guide_app/theme/app_colors.dart';
 

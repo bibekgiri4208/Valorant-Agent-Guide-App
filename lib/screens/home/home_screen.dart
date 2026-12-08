@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:valorant_guide_app/screens/agents/controllers_screen.dart';
 import 'package:valorant_guide_app/screens/agents/duelists_screen.dart';
 import 'package:valorant_guide_app/screens/agents/initiators_screen.dart';
